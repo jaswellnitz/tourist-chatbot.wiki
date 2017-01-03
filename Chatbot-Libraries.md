@@ -1,6 +1,6 @@
 ### Wit
-main - https://wit.ai/
-tutorial - http://knightlab.northwestern.edu/2016/05/23/getting-started-with-conversational-bots-using-wit-ai/
++ main - https://wit.ai/
++ tutorial - http://knightlab.northwestern.edu/2016/05/23/getting-started-with-conversational-bots-using-wit-ai/
 
 ### Api AI
 https://api.ai/
