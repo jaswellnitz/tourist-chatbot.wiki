@@ -1,0 +1,3 @@
+* PostGIS: Relational Database that can work with Geographical information (It uses the PsotgresSQL database along with a Java Library to tanslate queries) - http://postgis.net/
+* QGIS: GUI program that help manipulate geographic information visually. It can obtain its data from data files or from a DB (such as PostGIS) - http://qgis.org/en/site/
+* Open Street Map - Open source DB of geographic information. we can use it as source of information. https://www.openstreetmap.org/
