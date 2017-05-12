@@ -1,2 +1,2 @@
-Hipster Cat Bot - Conversational Interface. Multiplatform. Transport recomendations. - https://hipstercatbot.com/
+Hipster Cat Bot - Conversational Interface. Multiplatform. Transport recomendations. - https://hipstercatbot.com/  
 Faster City - Conversational Interface. Transport recomendations. - http://faster.city/
